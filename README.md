@@ -7,6 +7,13 @@
 
 ---
 
+## 🚧 Currently Working On
+- Blockchain-integrated healthcare platform (MedicinaChain)
+- Improving backend scalability and system performance
+- Strengthening secure system architecture and deployment pipelines
+
+---
+
 ## 🧠 Engineering Focus
 - Designing scalable backend systems (Django, Spring Boot, Node.js)
 - Building secure REST APIs with JWT & RBAC
@@ -24,6 +31,11 @@
 
 ---
 
+## 📊 GitHub Stats
+![Jared's GitHub stats](https://github-readme-stats.vercel.app/api?username=jared-solutions&show_icons=true)
+
+---
+
 ## 🔥 Featured Work
 
 ### 🏥 Healthcare Platform (MedicinaChain)
@@ -31,6 +43,7 @@ A secure system connecting patients, providers, and pharmacies
 - Implemented authentication (JWT + RBAC)  
 - Built scalable APIs using Spring Boot & Django  
 - Optimized performance for multi-user environments  
+
 
 ---
 
@@ -40,6 +53,7 @@ Offline-first system with real-time M-Pesa payment verification
 - Automated stock updates & reporting  
 - Secure transaction validation  
 
+
 ---
 
 ### 🏠 NyumbaLink – Rental Management Platform
@@ -47,13 +61,14 @@ Offline-first system with real-time M-Pesa payment verification
 - REST API architecture  
 - Secure and scalable backend design  
 
+
 ---
 
 ## 📊 What I Bring
 ✔️ Production-ready system design  
 ✔️ Secure backend architecture  
 ✔️ Payment integrations (M-Pesa)  
-✔️ Real-world problem solving  
+✔️ Solving real-world business and healthcare challenges  
 
 ---
 
@@ -61,18 +76,3 @@ Offline-first system with real-time M-Pesa payment verification
 📧 Email: ombongijared2@gmail.com  
 🔗 LinkedIn: https://linkedin.com/in/jared-ombongi-b9187127b  
 🌍 Portfolio: https://folio-psi-flame.vercel.app
-
-<!--
-**jared-solutions/jared-solutions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
